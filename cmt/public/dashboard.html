@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Registrations - Campus Event Portal</title>
+    <link rel="stylesheet" href="css/style.css?v=7">
+</head>
+
+<body>
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
+    <div class="bg-blob bg-blob-3"></div>
+    <header class="header">
+        <div class="container header-container">
+            <h1 class="logo"><a href="index.html">CampusEvents</a></h1>
+            <nav class="nav">
+                <a href="index.html">Events</a>
+                <a href="dashboard.html" class="active">My Registrations</a>
+                <a href="admin.html" id="nav-admin" style="display: none;">Add Event</a>
+                <a href="#" id="nav-logout">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <section class="page-header">
+            <h2>My Registrations</h2>
+            <p>View all the campus events you have registered for.</p>
+        </section>
+
+        <div id="registrations-loader" class="loader">Loading your registrations...</div>
+        <div id="registrations-error" class="error-msg" style="display: none;"></div>
+
+        <div class="events-grid" id="registrations-grid">
+            <!-- Registered Events will be populated here -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Campus Event Portal. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/api.js?v=7"></script>
+    <script src="js/main.js?v=7"></script>
+    <script src="js/dashboard.js?v=7"></script>
+</body>
+
+</html>

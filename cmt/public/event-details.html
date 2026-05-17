@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Details | Campus Event Portal</title>
+    <link rel="stylesheet" href="css/style.css?v=7">
+</head>
+<body>
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
+    <div class="bg-blob bg-blob-3"></div>
+    <header class="header">
+        <div class="container header-container">
+            <h1 class="logo"><a href="index.html">CampusEvents</a></h1>
+            <nav class="nav">
+                <a href="index.html" class="active">Events</a>
+                <a href="dashboard.html" id="nav-dashboard" style="display: none;">My Registrations</a>
+                <a href="admin.html" id="nav-admin" style="display: none;">Add Event</a>
+                <a href="login.html" id="nav-login">Login</a>
+                <a href="register.html" id="nav-register">Register</a>
+                <a href="#" id="nav-logout" style="display: none;">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content centered-content" style="align-items: flex-start; margin-top: 2rem;">
+        <div id="details-loader" class="loader">Loading event details...</div>
+        <div id="details-error" class="error-msg" style="display: none;"></div>
+
+        <div id="event-details-container" style="display: none; width: 100%; max-width: 800px; margin: 0 auto; background: var(--card-bg); border-radius: 16px; box-shadow: var(--shadow-lg); overflow: hidden; border: 1px solid rgba(255,255,255,0.8);">
+            <!-- Populated via JS -->
+        </div>
+    </main>
+
+    <script src="js/api.js?v=7"></script>
+    <script src="js/main.js?v=7"></script>
+    <script src="js/event-details.js?v=7"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Add Event | Campus Event Portal</title>
+    <link rel="stylesheet" href="css/style.css?v=7">
+</head>
+<body>
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
+    <div class="bg-blob bg-blob-3"></div>
+    <header class="header">
+        <div class="container header-container">
+            <h1 class="logo"><a href="index.html">CampusEvents</a></h1>
+            <nav class="nav">
+                <a href="index.html">Events</a>
+                <a href="dashboard.html" id="nav-dashboard" style="display: none;">My Registrations</a>
+                <a href="admin.html" class="active">Add Event</a>
+                <a href="login.html" id="nav-login">Login</a>
+                <a href="register.html" id="nav-register">Register</a>
+                <a href="#" id="nav-logout" style="display: none;">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <div style="display: flex; flex-direction: column; gap: 3rem; align-items: center;">
+            <div class="auth-card" style="margin-bottom: 2rem;">
+                <h2>Create New Event</h2>
+                <p class="subtitle">Add a new event dynamically</p>
+                
+                <div id="admin-error" class="error-msg" style="display: none;"></div>
+                <div id="admin-success" class="success-msg" style="display: none;"></div>
+                
+                <form id="add-event-form">
+                    <div class="form-group">
+                        <label for="title">Event Title</label>
+                        <input type="text" id="title" required placeholder="e.g. CodeFest 2026">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="date">Event Date & Time</label>
+                        <input type="datetime-local" id="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="venue">Venue</label>
+                        <input type="text" id="venue" required placeholder="Main Auditorium">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="seats">Total Seats</label>
+                        <input type="number" id="seats" required min="1" placeholder="100">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">Description</label>
+                        <input type="text" id="description" required placeholder="A brief description of the event">
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-block" id="submit-btn" style="margin-top: 10px;">Create Event</button>
+                </form>
+            </div>
+
+           
+            <div style="width: 100%; max-width: 900px;">
+                <h3 style="margin-bottom: 1.5rem; font-size: 1.8rem; color: var(--text-color);">Manage Events & Attendees</h3>
+                <div id="admin-events-list" style="display: flex; flex-direction: column; gap: 1rem;">
+          
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Campus Event Portal. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/api.js?v=7"></script>
+    <script src="js/main.js?v=7"></script>
+    <script src="js/admin.js?v=7"></script>
+</body>
+</html>

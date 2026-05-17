@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirm Registration | Campus Event Portal</title>
+    <link rel="stylesheet" href="css/style.css?v=7">
+</head>
+<body>
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
+    <div class="bg-blob bg-blob-3"></div>
+    <header class="header">
+        <div class="container header-container">
+            <h1 class="logo"><a href="index.html">CampusEvents</a></h1>
+            <nav class="nav">
+                <a href="index.html">Events</a>
+                <a href="dashboard.html" id="nav-dashboard" style="display: none;">My Registrations</a>
+                <a href="admin.html" id="nav-admin" style="display: none;">Add Event</a>
+                <a href="login.html" id="nav-login">Login</a>
+                <a href="register.html" id="nav-register">Register</a>
+                <a href="#" id="nav-logout" style="display: none;">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content centered-content">
+        <div class="auth-card" style="max-width: 550px;">
+            <h2>Confirm Registration</h2>
+            <p class="subtitle" style="margin-bottom: 1rem;">Please review the details below before securing your seat.</p>
+            
+            <div id="reg-loader" class="loader" style="padding: 1rem;">Loading event details...</div>
+            <div id="reg-error" class="error-msg" style="display: none;"></div>
+            <div id="reg-success" class="success-msg" style="display: none;"></div>
+            
+            <div id="event-summary" style="display: none; background: #f9fafb; padding: 1.5rem; border-radius: 8px; border: 1px solid var(--border-color); margin-bottom: 2rem;">
+                <h3 id="event-title" style="margin-bottom: 0.5rem; font-size: 1.3rem; color: var(--primary-dark);"></h3>
+                <p><strong>Date & Time:</strong> <span id="event-date"></span></p>
+                <p><strong>Venue:</strong> <span id="event-venue"></span></p>
+            </div>
+
+            <form id="registration-form" style="display: none;">
+                <h3 style="margin-bottom: 1.5rem; font-size: 1.25rem;">Participant Details</h3>
+                
+                <div class="form-group">
+                    <label for="student-id">Student ID / Roll Number</label>
+                    <input type="text" id="student-id" required placeholder="e.g. 21BCE0000">
+                </div>
+
+                <div class="form-group">
+                    <label for="college-name">College / University</label>
+                    <input type="text" id="college-name" required placeholder="University Name">
+                </div>
+
+                <div class="form-group">
+                    <label for="department">Department / Major</label>
+                    <input type="text" id="department" required placeholder="Computer Science">
+                </div>
+
+                <div class="form-group">
+                    <label for="year">Year of Study</label>
+                    <select id="year" required style="width: 100%; padding: 0.85rem 1rem; border: 1px solid var(--border-color); border-radius: 8px; font-family: var(--font-body); font-size: 1rem; background-color: #f9fafb;">
+                        <option value="" disabled selected>Select Year</option>
+                        <option value="1st Year">1st Year</option>
+                        <option value="2nd Year">2nd Year</option>
+                        <option value="3rd Year">3rd Year</option>
+                        <option value="4th Year">4th Year</option>
+                        <option value="Masters/PG">Masters/PG</option>
+                        <option value="PhD">PhD</option>
+                        <option value="Alumni">Alumni</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block" id="confirm-btn" style="margin-top: 2rem;">Confirm My Registration</button>
+            </form>
+            
+            <p class="auth-link" style="margin-top: 1rem;">
+                <a href="index.html" class="btn btn-secondary btn-block" style="background: transparent; color: var(--text-color); box-shadow: none; border: 1px solid var(--border-color);">Cancel and Go Back</a>
+            </p>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Campus Event Portal. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/api.js?v=7"></script>
+    <script src="js/main.js?v=7"></script>
+    <script src="js/event-registration.js?v=7"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Event Portal - Home</title>
+    <link rel="stylesheet" href="css/style.css?v=7">
+</head>
+<body>
+    <div class="bg-blob bg-blob-1"></div>
+    <div class="bg-blob bg-blob-2"></div>
+    <div class="bg-blob bg-blob-3"></div>
+    <header class="header">
+        <div class="container header-container">
+            <h1 class="logo">CampusEvents</h1>
+            <nav class="nav">
+                <a href="index.html" class="active">Events</a>
+                <a href="dashboard.html" id="nav-dashboard" style="display: none;">My Registrations</a>
+                <a href="admin.html" id="nav-admin" style="display: none;">Add Event</a>
+                <a href="login.html" id="nav-login">Login</a>
+                <a href="register.html" id="nav-register">Register</a>
+                <a href="#" id="nav-logout" style="display: none;">Logout</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <section class="page-header">
+            <h2>Upcoming Events</h2>
+            <p>Browse and register for the latest academic and extra-curricular events happening on campus.</p>
+        </section>
+
+        <!-- Search & Filter Bar -->
+        <div style="margin-bottom: 2.5rem; display: flex; justify-content: center;">
+            <input type="text" id="event-search-bar" placeholder="🔍 Search events by name or venue..." style="width: 100%; max-width: 600px; padding: 1rem 1.5rem; border-radius: 50px; border: 1px solid var(--border-color); background: rgba(255,255,255,0.9); box-shadow: var(--shadow-sm); font-size: 1rem; color: var(--text-color); transition: all 0.3s ease; outline: none;">
+        </div>
+        
+        <div id="events-loader" class="loader">Loading events...</div>
+        <div id="events-error" class="error-msg" style="display: none;"></div>
+        
+        <div class="events-grid" id="events-grid">
+            <!-- Events will be populated here via JavaScript -->
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Campus Event Portal. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/api.js?v=7"></script>
+    <script src="js/main.js?v=7"></script>
+    <script src="js/events.js?v=7"></script>
+</body>
+</html>
